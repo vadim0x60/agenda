@@ -1,0 +1,9 @@
+.amp/in/
+.amp/out/
+.amp/portals/
+.data/
+.env*
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

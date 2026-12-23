@@ -1,0 +1,22 @@
+[project]
+name = "agenda"
+version = "0.1.0"
+description = "Personal CalDAV server with location-based planning calendars"
+requires-python = ">=3.12"
+dependencies = [
+    "astral>=3.2,<4",
+    "httpx>=0.28,<1",
+    "icalendar>=7.3,<8",
+    "radicale>=3.9.4,<4",
+    "recurring-ical-events>=3.10,<4",
+    "waitress>=3,<4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.14"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

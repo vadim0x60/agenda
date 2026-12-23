@@ -1,0 +1,9 @@
+services:
+  agenda:
+    command: uv run --frozen python -m agenda --demo
+    port: 5232
+    health: /.well-known/caldav
+    review: false
+    portal:
+      title: Agenda CalDAV
+      description: CalDAV demo with synthetic events. Sign in as agenda with the local demo password.
