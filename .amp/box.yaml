@@ -1,0 +1,11 @@
+build: >-
+  uv export --frozen --no-dev |
+  uv pip sync --require-hashes --python-version 3.12 --target .amp/out/lib -
+source: false
+artifacts: [agenda, .amp/out/lib]
+services:
+  agenda:
+    command: AGENDA_DATA_DIR="$AMP_DEPLOYMENT_DATA_DIRECTORY" exec python3 -B -m agenda
+    env:
+      AGENDA_HOST: 0.0.0.0
+      PYTHONPATH: .amp/out/lib
