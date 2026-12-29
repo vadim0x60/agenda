@@ -1,0 +1,10 @@
+{
+  "targets": {
+    "default": {
+      "on": "vadimdotme/thebox",
+      "name": "agenda",
+      "branch": "amp-box",
+      "domain": "agenda.vadim.me"
+    }
+  }
+}
