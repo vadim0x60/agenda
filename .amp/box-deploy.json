@@ -3,7 +3,7 @@
     "default": {
       "on": "vadimdotme/thebox",
       "name": "agenda",
-      "branch": "amp-box",
+      "branch": "master",
       "domain": "agenda.vadim.me"
     }
   }
